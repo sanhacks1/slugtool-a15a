@@ -1,2 +1,2 @@
 # slugtool
-Small shell scripts that turn titles into file names.
+Small shell scripts that turn release titles into file names.
